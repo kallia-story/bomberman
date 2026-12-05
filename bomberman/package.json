@@ -1,0 +1,13 @@
+{
+  "name": "bomberman",
+  "version": "1.0.0",
+  "description": "HTML5 Bomberman example built by the planner/designer/developer/qa skill pipeline",
+  "scripts": {
+    "serve": "node tests/serve.mjs 8080",
+    "test": "node --test tests/qa.test.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "puppeteer-core": "^25.19.0"
+  }
+}

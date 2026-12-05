@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bomberman</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading">LOADING…</div>
+<div id="wrap">
+  <section id="menu">
+    <img id="menu-art" class="pix" src="materials/splash.png" width="600" height="270"
+         alt="Bomberman title art">
+    <div class="row">
+      <button id="btn-play" class="btn">PLAY</button>
+      <button id="btn-menu-help" class="iconbtn help50" aria-label="help"></button>
+    </div>
+  </section>
+  <section id="game" hidden>
+    <div id="hud">
+      <div class="item"><img class="pix" src="materials/clock.png" width="58" height="58" alt="">
+        <span id="hud-time">200</span></div>
+      <div class="item"><img src="materials/star.png" width="34" height="32" alt="">
+        <span id="hud-score">0</span></div>
+      <div class="item lives" id="hud-lives"></div>
+      <div class="item small"><img class="pix" src="materials/bomb3.png" width="36" height="36" alt="">
+        <span id="hud-bombs">×1</span></div>
+      <div class="item small"><img class="pix" src="materials/power.png" width="36" height="36" alt="">
+        <span id="hud-blast">×2</span></div>
+      <div class="spacer"></div>
+      <button id="btn-pause" class="iconbtn pause40" aria-label="pause"></button>
+      <button id="btn-help" class="iconbtn help40" aria-label="help"></button>
+    </div>
+    <div id="stage">
+      <canvas id="board" width="570" height="484"></canvas>
+      <div id="ov-pause" class="overlay"><div class="dim"></div>
+        <div class="panel"><h3>PAUSED</h3>
+          <div class="row">
+            <button id="btn-resume" class="btn">RESUME</button>
+            <button id="btn-restart-p" class="btn">RESTART</button>
+          </div>
+        </div>
+      </div>
+      <div id="ov-help" class="overlay"><div class="dim"></div>
+        <div class="panel help"><h3>HOW TO PLAY</h3>
+          <p>MOVE: ARROWS / WASD / D-PAD</p>
+          <p>BOMB: SPACE / X / BOMB BUTTON</p>
+          <p>PAUSE: P / ESC &nbsp; HELP: H</p>
+          <p>KILL ALL ENEMIES, THEN ENTER THE DOOR.</p>
+          <button id="btn-close-help" class="btn">CLOSE</button>
+        </div>
+      </div>
+      <div id="ov-win" class="overlay"><div class="dim"></div>
+        <div class="endcol">
+          <div class="banner"><img src="materials/win_banner.png" width="496" height="134" alt="">
+            <span class="winlabel">LEVEL CLEAR!</span></div>
+          <div class="stars" id="win-stars">
+            <img src="materials/star.png" width="68" height="64" alt="">
+            <img src="materials/star.png" width="68" height="64" alt="">
+            <img src="materials/star.png" width="68" height="64" alt="">
+          </div>
+          <div class="plank"><span id="win-score">SCORE 0</span>
+            <img class="pix" src="materials/friend.png" width="27" height="36" alt=""></div>
+          <button id="btn-again" class="btn">PLAY AGAIN</button>
+        </div>
+      </div>
+      <div id="ov-lose" class="overlay"><div class="dim"></div>
+        <div class="endcol">
+          <div class="banner"><img src="materials/lose_banner.png" width="287" height="71" alt="">
+            <span class="loselabel">GAME OVER</span></div>
+          <div class="plank"><span id="lose-score">SCORE 0</span></div>
+          <button id="btn-retry" class="btn">RETRY</button>
+        </div>
+      </div>
+    </div>
+    <div id="touchrow">
+      <div class="dpad">
+        <div class="empty"></div>
+        <button id="touch-up" class="iconbtn t64 a-up" aria-label="up"></button>
+        <div class="empty"></div>
+        <button id="touch-left" class="iconbtn t64 a-left" aria-label="left"></button>
+        <div class="empty"></div>
+        <button id="touch-right" class="iconbtn t64 a-right" aria-label="right"></button>
+        <div class="empty"></div>
+        <button id="touch-down" class="iconbtn t64 a-down" aria-label="down"></button>
+        <div class="empty"></div>
+      </div>
+      <button id="touch-bomb" class="iconbtn t88" aria-label="bomb"></button>
+    </div>
+  </section>
+</div>
+<script src="js/assets.js"></script>
+<script src="js/state.js"></script>
+<script src="js/game.js"></script>
+<script src="js/render.js"></script>
+<script src="js/input.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/debug.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
