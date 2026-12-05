@@ -1,8 +1,10 @@
-# Bombermaaan
+# Bomberman
 
 A single-level, browser-based Bomberman clone built with vanilla HTML5 canvas,
 CSS, and JavaScript — no build step, no runtime dependencies. All graphics come
 from the pixel-art sprite set in `bomberman/materials/`.
+
+![Gameplay — bomb blast destroying bricks](bomberman/tests/screenshots/02-playing-blast.png)
 
 ## Features
 
@@ -88,4 +90,4 @@ and `bomberman/DESIGN.md` (screen layouts, palette, motion timings).
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Apache License 2.0 — see [LICENSE](LICENSE).

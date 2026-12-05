@@ -6,7 +6,7 @@
     "serve": "node tests/serve.mjs 8080",
     "test": "node --test tests/qa.test.mjs"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "devDependencies": {
     "puppeteer-core": "^25.19.0"
   }
